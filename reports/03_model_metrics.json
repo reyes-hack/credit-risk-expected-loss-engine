@@ -1,0 +1,51 @@
+{
+  "selection": {
+    "criterion": "highest train 5-fold mean ROC-AUC before calibration",
+    "winner": "hist_gradient_boosting",
+    "best_parameters": {
+      "logistic": {
+        "model__C": 0.1,
+        "model__class_weight": "balanced"
+      },
+      "hist_gradient_boosting": {
+        "model__max_leaf_nodes": 15
+      }
+    },
+    "cv_folds": 5,
+    "cv_random_state": 42
+  },
+  "calibration": {
+    "method": "sigmoid",
+    "folds": 5,
+    "random_state": 123,
+    "ensemble": false
+  },
+  "test_metrics_calibrated": {
+    "logistic": {
+      "roc_auc": 0.8617829065485956,
+      "gini": 0.7235658130971911,
+      "average_precision": 0.39276276099187785,
+      "ks": 0.5687548408849282,
+      "brier": 0.05037576148940491
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.8681447034316334,
+      "gini": 0.7362894068632668,
+      "average_precision": 0.40822899531236123,
+      "ks": 0.5782982265714531,
+      "brier": 0.04869298973617871
+    }
+  },
+  "illustrative_assumptions": {
+    "ead": 10000.0,
+    "lgd": 0.45,
+    "warning": "illustrative only; not estimated from dataset"
+  },
+  "versions": {
+    "python": "3.12.2",
+    "pandas": "2.3.1",
+    "numpy": "2.3.4",
+    "scikit_learn": "1.7.1",
+    "joblib": "1.5.1"
+  }
+}

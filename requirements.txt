@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+shap
+matplotlib
+seaborn
+streamlit
+joblib
+requests
+scipy
+jupyter
+ipykernel
+threadpoolctl
